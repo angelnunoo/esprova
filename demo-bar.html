@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demo de La Sobremesa, un bar ficticio con carta, horarios y ubicación de ejemplo.">
+  <title>La Sobremesa — Demo de Esprova Studio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="site-bar">
+  <header class="site-header wrap">
+    <a class="brand brand-warm" href="demo-bar.html">la sobremesa<span class="brand-dot">.</span></a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#carta">Carta</a>
+      <a href="#horarios">Horarios</a>
+      <a href="#ubicacion">Dónde estamos</a>
+    </nav>
+    <a class="button button-outline" href="index.html#demos">← Volver a las demos</a>
+  </header>
+
+  <main>
+    <section class="bar-hero wrap">
+      <div class="bar-hero-copy">
+        <p class="eyebrow eyebrow-warm">Un bar de barrio · Demo ficticia</p>
+        <h1>Qué bien<br><em>se está aquí.</em></h1>
+        <p>Desayunos sin prisa, algo rico para compartir y sobremesas que se alargan.</p>
+        <a class="button button-warm" href="#carta">Ver la carta</a>
+      </div>
+      <div class="bar-hero-photo image-bar" role="img" aria-label="Sala cálida de un restaurante"></div>
+    </section>
+
+    <section class="section wrap section-warm" id="carta">
+      <div class="section-heading">
+        <p class="eyebrow eyebrow-warm">Hecho para compartir</p>
+        <h2>La carta</h2>
+        <p>Algo rico para cada momento del día.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filtrar carta por categoría">
+        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Toda la carta</button>
+        <button class="filter-button" type="button" data-filter="desayunos" aria-pressed="false">Desayunos</button>
+        <button class="filter-button" type="button" data-filter="raciones" aria-pressed="false">Raciones</button>
+        <button class="filter-button" type="button" data-filter="postres" aria-pressed="false">Postres</button>
+      </div>
+      <div class="menu-grid" aria-live="polite">
+        <article class="menu-item" data-category="desayunos">
+          <div><h3>Tostada de tomate y aceite</h3><p>Pan de masa madre, tomate rallado y AOVE.</p></div><strong>4,50 €</strong>
+        </article>
+        <article class="menu-item" data-category="desayunos">
+          <div><h3>Yogur, fruta y granola</h3><p>Yogur natural, fruta de temporada y granola.</p></div><strong>5,50 €</strong>
+        </article>
+        <article class="menu-item" data-category="raciones">
+          <div><h3>Patatas bravas</h3><p>Patatas doradas con salsa brava casera.</p></div><strong>8,00 €</strong>
+        </article>
+        <article class="menu-item" data-category="raciones">
+          <div><h3>Hummus de la casa</h3><p>Garbanzos, limón, especias y pan tostado.</p></div><strong>9,50 €</strong>
+        </article>
+        <article class="menu-item" data-category="raciones">
+          <div><h3>Tabla de quesos</h3><p>Selección de quesos con fruta y pan.</p></div><strong>14,00 €</strong>
+        </article>
+        <article class="menu-item" data-category="postres">
+          <div><h3>Tarta de queso</h3><p>Cremosa, horneada en casa.</p></div><strong>6,00 €</strong>
+        </article>
+        <article class="menu-item" data-category="postres">
+          <div><h3>Flan de vainilla</h3><p>Flan casero con caramelo.</p></div><strong>5,00 €</strong>
+        </article>
+      </div>
+      <p class="demo-note">Negocio y carta ficticios. Precios de ejemplo.</p>
+    </section>
+
+    <section class="section wrap bar-info-grid">
+      <article class="info-panel" id="horarios">
+        <p class="eyebrow eyebrow-warm">Pásate cuando quieras</p>
+        <h2>Horarios</h2>
+        <dl class="hours-list">
+          <div><dt>Lunes</dt><dd>Cerrado</dd></div>
+          <div><dt>Martes – viernes</dt><dd>08:30 – 21:00</dd></div>
+          <div><dt>Sábado</dt><dd>09:00 – 22:00</dd></div>
+          <div><dt>Domingo</dt><dd>09:00 – 15:00</dd></div>
+        </dl>
+      </article>
+      <article class="info-panel" id="ubicacion">
+        <p class="eyebrow eyebrow-warm">Ubicación de ejemplo</p>
+        <h2>Por el centro</h2>
+        <p>Plaza del Mercado, 8<br>46001 Valencia</p>
+        <p class="demo-note">Dirección ficticia, incluida solo como ejemplo de diseño.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap site-footer-warm">
+    <a class="brand brand-warm" href="demo-bar.html">la sobremesa<span class="brand-dot">.</span></a>
+    <p>Un negocio ficticio creado como demo por Esprova Studio.</p>
+    <a href="index.html#demos">Volver a Esprova Studio ↗</a>
+  </footer>
+  <a class="esprova-credit" href="https://www.instagram.com/esprova.studio/" target="_blank" rel="noopener noreferrer" aria-label="Esprova Studio en Instagram" title="Esprova Studio">
+    <span class="esprova-credit-mark" aria-hidden="true">✳</span><span>esprova<span class="esprova-credit-dot">.</span></span>
+  </a>
+</body>
+</html>
