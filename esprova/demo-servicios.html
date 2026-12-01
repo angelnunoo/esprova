@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demo de Estudio Nueve, una barbería ficticia con tarifas y solicitud de cita simulada.">
+  <title>Estudio Nueve — Demo de Esprova Studio</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="site-barber">
+  <header class="site-header wrap">
+    <a class="brand brand-barber" href="demo-servicios.html">ESTUDIO<span class="brand-dot">/</span>NUEVE</a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#horario">Horario</a>
+      <a href="#cita">Cita</a>
+    </nav>
+    <a class="button button-outline" href="index.html#demos">← Volver a las demos</a>
+  </header>
+
+  <main>
+    <section class="barber-hero wrap">
+      <div class="barber-hero-copy">
+        <p class="eyebrow eyebrow-barber">Barbería · Demo ficticia</p>
+        <h1>Tu estilo.<br><em>Sin atajos.</em></h1>
+        <p>Corte, barba y un rato para ti. Un estudio de barrio con atención al detalle.</p>
+        <a class="button button-barber" href="#cita">Solicitar una cita</a>
+      </div>
+      <div class="barber-hero-photo image-barber" role="img" aria-label="Barbero trabajando en un corte de pelo"></div>
+    </section>
+
+    <section class="section wrap section-barber" id="servicios">
+      <div class="section-heading">
+        <p class="eyebrow eyebrow-barber">Al detalle</p>
+        <h2>Servicios y tarifas</h2>
+        <p>Precios de ejemplo para esta barbería ficticia.</p>
+      </div>
+      <div class="price-list">
+        <article><div><h3>Corte clásico</h3><p>Corte a tijera o máquina y acabado.</p></div><strong>22 €</strong></article>
+        <article><div><h3>Corte y barba</h3><p>Corte, arreglo de barba y toalla caliente.</p></div><strong>34 €</strong></article>
+        <article><div><h3>Arreglo de barba</h3><p>Perfilado y cuidado de barba.</p></div><strong>18 €</strong></article>
+        <article><div><h3>Afeitado tradicional</h3><p>Afeitado clásico con navaja y toalla caliente.</p></div><strong>20 €</strong></article>
+      </div>
+    </section>
+
+    <section class="section wrap barber-details">
+      <article class="info-panel" id="horario">
+        <p class="eyebrow eyebrow-barber">Ven a vernos</p>
+        <h2>Horario</h2>
+        <dl class="hours-list">
+          <div><dt>Lunes</dt><dd>Cerrado</dd></div>
+          <div><dt>Martes – viernes</dt><dd>10:00 – 19:00</dd></div>
+          <div><dt>Sábado</dt><dd>10:00 – 14:00</dd></div>
+          <div><dt>Domingo</dt><dd>Cerrado</dd></div>
+        </dl>
+        <p class="demo-note">Horario ficticio de ejemplo.</p>
+      </article>
+      <article class="info-panel barber-location">
+        <p class="eyebrow eyebrow-barber">Dónde estamos</p>
+        <h2>En el barrio</h2>
+        <p>Calle de Ejemplo, 9<br>28012 Madrid</p>
+        <p class="demo-note">Dirección ficticia, incluida solo como ejemplo de diseño.</p>
+      </article>
+    </section>
+
+    <section class="section wrap booking-section" id="cita">
+      <div class="booking-intro">
+        <p class="eyebrow eyebrow-barber">Solicitud simulada</p>
+        <h2>¿Buscamos un hueco?</h2>
+        <p>Elige servicio, fecha y hora para ver un resumen de ejemplo.</p>
+        <p class="demo-warning">Esta demo no envía ni confirma reservas. Tu solicitud solo se muestra aquí.</p>
+      </div>
+      <form class="booking-form" id="booking-form">
+        <label for="booking-service">Servicio</label>
+        <select id="booking-service" name="service" required>
+          <option value="">Elige un servicio</option>
+          <option value="Corte clásico — 22 €">Corte clásico — 22 €</option>
+          <option value="Corte y barba — 34 €">Corte y barba — 34 €</option>
+          <option value="Arreglo de barba — 18 €">Arreglo de barba — 18 €</option>
+          <option value="Afeitado tradicional — 20 €">Afeitado tradicional — 20 €</option>
+        </select>
+        <label for="booking-date">Fecha</label>
+        <input id="booking-date" name="date" type="date" required>
+        <p class="form-hint">Cerrado los domingos y lunes.</p>
+        <label for="booking-time">Hora</label>
+        <select id="booking-time" name="time" required>
+          <option value="">Elige una hora</option>
+          <option>10:00</option>
+          <option>11:00</option>
+          <option>12:00</option>
+          <option>13:00</option>
+          <option>15:00</option>
+          <option>16:00</option>
+          <option>17:00</option>
+          <option>18:00</option>
+        </select>
+        <p class="form-message" id="booking-message" role="status" aria-live="polite"></p>
+        <button class="button button-barber" type="submit">Ver resumen de la solicitud</button>
+        <div class="booking-summary" id="booking-summary" aria-live="polite" hidden></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap site-footer-barber">
+    <a class="brand brand-barber" href="demo-servicios.html">ESTUDIO<span class="brand-dot">/</span>NUEVE</a>
+    <p>Un negocio ficticio creado como demo por Esprova Studio.</p>
+    <a href="index.html#demos">Volver a Esprova Studio ↗</a>
+  </footer>
+  <a class="esprova-credit" href="https://www.instagram.com/esprova.studio/" target="_blank" rel="noopener noreferrer" aria-label="Esprova Studio en Instagram" title="Esprova Studio">
+    <span class="esprova-credit-mark" aria-hidden="true">✳</span><span>esprova<span class="esprova-credit-dot">.</span></span>
+  </a>
+</body>
+</html>
