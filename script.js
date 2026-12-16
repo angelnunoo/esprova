@@ -148,6 +148,69 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  /* ---------- Portada: inclinación del escenario y escaparate guiado por el scroll ---------- */
+  const stage = $("[data-tilt]");
+  const showcase = $(".showcase");
+  if (!reducedMotion && (stage || showcase)) {
+    const showSteps = showcase ? $$(".show-step", showcase) : [];
+    const shots = [];
+    const dots = [];
+    if (showSteps.length) {
+      const device = createElement("li", "show-device");
+      device.setAttribute("aria-hidden", "true");
+      const phone = createElement("div", "device-phone");
+      const rail = createElement("div", "device-dots");
+      showSteps.forEach((step) => {
+        const shot = $(".scr", step).cloneNode(true);
+        const dot = createElement("i");
+        phone.append(shot);
+        rail.append(dot);
+        shots.push(shot);
+        dots.push(dot);
+      });
+      device.append(phone, rail);
+      showcase.append(device);
+      showcase.classList.add("is-live");
+    }
+
+    let queued = false;
+    const paint = () => {
+      queued = false;
+      const viewport = window.innerHeight;
+      if (stage) {
+        const top = stage.getBoundingClientRect().top;
+        const tilt = Math.min(Math.max((top - viewport * 0.2) / (viewport * 0.7), 0), 1);
+        stage.style.setProperty("--tilt", tilt.toFixed(3));
+      }
+      if (!showSteps.length) return;
+      let active = 0;
+      let best = Infinity;
+      showSteps.forEach((step, i) => {
+        const rect = step.getBoundingClientRect();
+        const distance = Math.abs(rect.top + rect.height / 2 - viewport / 2);
+        if (distance < best) {
+          best = distance;
+          active = i;
+        }
+      });
+      showSteps.forEach((step, i) => {
+        step.classList.toggle("is-active", i === active);
+        shots[i].classList.toggle("is-active", i === active);
+        shots[i].classList.toggle("is-past", i < active);
+        dots[i].classList.toggle("is-active", i === active);
+      });
+      showcase.dataset.theme = active < 2 ? "bar" : "barber";
+    };
+    const queue = () => {
+      if (queued) return;
+      queued = true;
+      window.requestAnimationFrame(paint);
+    };
+    window.addEventListener("scroll", queue, { passive: true });
+    window.addEventListener("resize", queue);
+    paint();
+  }
+
   /* ---------- Efectos de puntero (solo ratón o trackpad) ---------- */
   if (finePointer && !reducedMotion) {
     $$("[data-spot]").forEach((card) => {
