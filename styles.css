@@ -56,10 +56,10 @@ h1, h2, h3, p { margin-top: 0; }
 .site-footer > a:last-child { font-weight: 700; }
 
 /* Shared photo treatments use color beneath the image as a no-network fallback. */
-.image-bar { background-color: #493a26; background-image: linear-gradient(180deg, #10110b20, #10110b66), url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=85"); background-size: cover; background-position: center; }
+.image-bar { background-color: #493a26; background-image: linear-gradient(180deg, #10110b20, #10110b66), url("esprova/puente-de-zardain/puente-zardain.png"); background-size: cover; background-position: center; }
 .image-barber { background-color: #263638; background-image: linear-gradient(180deg, #0613102b, #061310a6), url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1400&q=85"); background-size: cover; background-position: center; }
 
-/* La Sobremesa */
+/* Demo de bar */
 .site-bar { --bg: #17130f; --ink: #f3eadc; --muted: #c9b9a2; --line: #44372a; --panel: #211b15; --warm: #e5a56a; color-scheme: dark; font-family: "Playfair Display", Georgia, serif; }
 .site-bar .main-nav, .site-bar .button, .site-bar .eyebrow, .site-bar .menu-item p, .site-bar .hours-list, .site-bar .demo-note { font-family: "DM Sans", Arial, sans-serif; }
 .site-bar .brand { font-family: "Playfair Display", Georgia, serif; font-size: 23px; letter-spacing: -.8px; }
