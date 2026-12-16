@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Demo de Estudio Nueve, una barbería ficticia con tarifas y solicitud de cita simulada.">
   <title>Estudio Nueve — Demo de Esprova Studio</title>
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" href="esprova.png">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
@@ -22,51 +22,67 @@
 
   <main>
     <section class="barber-hero wrap">
+      <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="barber-hero-copy">
         <p class="eyebrow eyebrow-barber">Barbería · Demo ficticia</p>
-        <h1>Tu estilo.<br><em>Sin atajos.</em></h1>
+        <h1 data-split>Tu estilo.<br><em>Sin atajos.</em></h1>
         <p>Corte, barba y un rato para ti. Un estudio de barrio con atención al detalle.</p>
-        <a class="button button-barber" href="#cita">Solicitar una cita</a>
+        <div class="hero-actions">
+          <a class="button button-barber" data-magnetic href="#cita">Solicitar una cita</a>
+          <p class="open-status" data-open-status title="Según el horario de ejemplo" hidden></p>
+        </div>
       </div>
-      <div class="barber-hero-photo image-barber" role="img" aria-label="Barbero trabajando en un corte de pelo"></div>
+      <div class="hero-visual" data-parallax>
+        <div class="photo-frame"><div class="barber-hero-photo photo-zoom image-barber" role="img" aria-label="Barbero trabajando en un corte de pelo"></div></div>
+        <span class="pole" aria-hidden="true"></span>
+      </div>
     </section>
 
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <ul class="marquee-group"><li>Corte</li><li>Barba</li><li>Un rato para ti</li><li>Atención al detalle</li><li>Corte</li><li>Barba</li><li>Un rato para ti</li><li>Atención al detalle</li></ul>
+        <ul class="marquee-group"><li>Corte</li><li>Barba</li><li>Un rato para ti</li><li>Atención al detalle</li><li>Corte</li><li>Barba</li><li>Un rato para ti</li><li>Atención al detalle</li></ul>
+      </div>
+    </div>
+
     <section class="section wrap section-barber" id="servicios">
-      <div class="section-heading">
+      <div class="section-heading" data-reveal>
         <p class="eyebrow eyebrow-barber">Al detalle</p>
         <h2>Servicios y tarifas</h2>
         <p>Precios de ejemplo para esta barbería ficticia.</p>
       </div>
       <div class="price-list">
-        <article><div><h3>Corte clásico</h3><p>Corte a tijera o máquina y acabado.</p></div><strong>22 €</strong></article>
-        <article><div><h3>Corte y barba</h3><p>Corte, arreglo de barba y toalla caliente.</p></div><strong>34 €</strong></article>
-        <article><div><h3>Arreglo de barba</h3><p>Perfilado y cuidado de barba.</p></div><strong>18 €</strong></article>
-        <article><div><h3>Afeitado tradicional</h3><p>Afeitado clásico con navaja y toalla caliente.</p></div><strong>20 €</strong></article>
+        <article data-service="Corte clásico" data-reveal data-spot><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle pathLength="1" cx="12" cy="13" r="6"/><circle pathLength="1" cx="12" cy="35" r="6"/><path pathLength="1" d="M17 17l25 19"/><path pathLength="1" d="M17 31l25-19"/></svg><div><h3>Corte clásico</h3><p>Corte a tijera o máquina y acabado.</p></div><strong>22 €</strong></article>
+        <article data-service="Corte y barba" data-reveal data-spot><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path pathLength="1" d="M7 14h34v9H7z"/><path pathLength="1" d="M11 23v11M17 23v11M23 23v11M29 23v11M35 23v11"/></svg><div><h3>Corte y barba</h3><p>Corte, arreglo de barba y toalla caliente.</p></div><strong>34 €</strong></article>
+        <article data-service="Arreglo de barba" data-reveal data-spot><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path pathLength="1" d="M10 14c0 18 6 28 14 28s14-10 14-28"/><path pathLength="1" d="M14 23c5-4 8-2 10 0c2-2 5-4 10 0"/><path pathLength="1" d="M20 31h8"/></svg><div><h3>Arreglo de barba</h3><p>Perfilado y cuidado de barba.</p></div><strong>18 €</strong></article>
+        <article data-service="Afeitado tradicional" data-reveal data-spot><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path pathLength="1" d="M8 12l26 14-4 7L6 19z"/><path pathLength="1" d="M31 29l11 11"/></svg><div><h3>Afeitado tradicional</h3><p>Afeitado clásico con navaja y toalla caliente.</p></div><strong>20 €</strong></article>
       </div>
     </section>
 
     <section class="section wrap barber-details">
-      <article class="info-panel" id="horario">
+      <article class="info-panel" id="horario" data-reveal data-spot>
         <p class="eyebrow eyebrow-barber">Ven a vernos</p>
         <h2>Horario</h2>
+        <p class="open-status" data-open-status title="Según el horario de ejemplo" hidden></p>
         <dl class="hours-list">
-          <div><dt>Lunes</dt><dd>Cerrado</dd></div>
-          <div><dt>Martes – viernes</dt><dd>10:00 – 19:00</dd></div>
-          <div><dt>Sábado</dt><dd>10:00 – 14:00</dd></div>
-          <div><dt>Domingo</dt><dd>Cerrado</dd></div>
+          <div data-days="1"><dt>Lunes</dt><dd>Cerrado</dd></div>
+          <div data-days="2,3,4,5" data-open="10:00" data-close="19:00"><dt>Martes – viernes</dt><dd>10:00 – 19:00</dd></div>
+          <div data-days="6" data-open="10:00" data-close="14:00"><dt>Sábado</dt><dd>10:00 – 14:00</dd></div>
+          <div data-days="0"><dt>Domingo</dt><dd>Cerrado</dd></div>
         </dl>
         <p class="demo-note">Horario ficticio de ejemplo.</p>
       </article>
-      <article class="info-panel barber-location">
+      <article class="info-panel barber-location" data-reveal data-spot>
         <p class="eyebrow eyebrow-barber">Dónde estamos</p>
         <h2>En el barrio</h2>
         <p>Calle de Ejemplo, 9<br>28012 Madrid</p>
+        <div class="map" aria-hidden="true"><span class="map-pin"></span></div>
         <p class="demo-note">Dirección ficticia, incluida solo como ejemplo de diseño.</p>
       </article>
     </section>
 
     <section class="section wrap booking-section" id="cita">
-      <div class="booking-intro">
+      <div class="booking-intro" data-reveal>
         <p class="eyebrow eyebrow-barber">Solicitud simulada</p>
         <h2>¿Buscamos un hueco?</h2>
         <p>Elige servicio, fecha y hora para ver un resumen de ejemplo.</p>
